@@ -1,7 +1,5 @@
 <div align="center">
 
-<img width="100%" src="assets/gran-canaria.png" alt="The mountains of Gran Canaria in a field of blue points" />
-
 # Hi there, I'm Cristóbal 👋
 
 **AI Engineer & Full Stack Developer** · Gran Canaria, Spain
@@ -13,11 +11,21 @@
 
 </div>
 
+## 👨‍💻 About me
+
+I’m a computer engineer based in the Canary Islands, currently pursuing a master’s degree in Artificial Intelligence. I like building things from scratch to understand how they work, then measuring where the time and computing resources go.
+
+That curiosity led me from training a Transformer for image classification to building a language model in Spanish. I also enjoy the application side of AI, especially designing interfaces that let people inspect the sources behind an answer.
+
 ## 🚀 Featured projects
 
 ### 👁️ [High-Performance Vision Transformer](https://github.com/Cristobal-Jesus/High-Performance-Vision-Transformer#experimental-results)
 
-I trained a Vision Transformer from scratch to classify images across **20 categories**. I compared it with ResNet-50 and ViT-B/16 to understand how accuracy, training time and energy use vary across models.
+For my bachelor’s thesis, I trained a Vision Transformer from scratch to classify images across **20 categories**. I compared it with pretrained ResNet-50 and ViT-B/16 models and tracked accuracy, runtime and energy consumption.
+
+One question I explored was how much the training pipeline matters. I used NVIDIA DALI for image loading and preprocessing, experimented with distributed training and studied how pruning and quantisation affected the model.
+
+[Compare test accuracy](https://github.com/Cristobal-Jesus/High-Performance-Vision-Transformer/blob/main/outputs/inference/model_comparison/accuracy_comparison.png) · [See the H200 training curves](https://github.com/Cristobal-Jesus/High-Performance-Vision-Transformer/blob/main/outputs/figures/transformer/H200/e384/training_curves.png)
 
 ![Python](https://img.shields.io/badge/Python-101D32?style=for-the-badge&logo=python&logoColor=3776AB) ![PyTorch](https://img.shields.io/badge/PyTorch-101D32?style=for-the-badge&logo=pytorch&logoColor=EE4C2C) ![CUDA](https://img.shields.io/badge/NVIDIA_CUDA-101D32?style=for-the-badge&logo=nvidia&logoColor=76B900) ![NVIDIA DALI](https://img.shields.io/badge/NVIDIA_DALI-101D32?style=for-the-badge&logo=nvidia&logoColor=76B900) ![Slurm](https://img.shields.io/badge/Slurm-101D32?style=for-the-badge)
 
@@ -51,7 +59,9 @@ A local assistant that routes support requests, searches manuals in Chroma and r
 
 ## 💻 Full stack development
 
-At **Inerza**, I built chatbot usage dashboards in Angular and TypeScript and integrated an AI question-answering module with a Java and Spring Boot backend.
+During my internship at **Inerza**, I worked on a platform for managing chatbots. I built dashboards in Angular and TypeScript that turned JSON responses from REST APIs into usage statistics.
+
+I also integrated an AI question-answering module with the Java and Spring Boot backend. Working across both parts of the application gave me experience tracing a feature from the interface to the server and reviewing design decisions with the team.
 
 ![Java](https://img.shields.io/badge/Java-101D32?style=for-the-badge&logo=openjdk&logoColor=ED8B00) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-101D32?style=for-the-badge&logo=springboot&logoColor=6DB33F) ![TypeScript](https://img.shields.io/badge/TypeScript-101D32?style=for-the-badge&logo=typescript&logoColor=3178C6) ![Angular](https://img.shields.io/badge/Angular-101D32?style=for-the-badge&logo=angular&logoColor=DD0031) ![REST API](https://img.shields.io/badge/REST_APIs-101D32?style=for-the-badge)
 
